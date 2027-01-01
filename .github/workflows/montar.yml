@@ -29,7 +29,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { repository: synnuhe/nave-otica, ref: '${{ steps.ref.outputs.ref }}', path: app, persist-credentials: false }
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with: { repository: synnuhe/nave-otica, ref: '${{ vars.FERRAMENTAS || ''main'' }}', path: ferramentas, persist-credentials: false }
+        with: { repository: synnuhe/nave-otica, ref: '${{ vars.FERRAMENTAS || ''comercial/os-sem-limite'' }}', path: ferramentas, persist-credentials: false }
       - name: Monta (para se sobrar qualquer referência à produção)
         env:
           NAVE_APP: ${{ github.workspace }}/app

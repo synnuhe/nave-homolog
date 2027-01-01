@@ -1,2 +1,2 @@
-12
-PR 12 em 20458d8, com a main de 30/12 (precos novos)
+20
+PR 20: OS sem limite + historico sem repeticao (contem 9 e 10; o 12 fica guardado)
